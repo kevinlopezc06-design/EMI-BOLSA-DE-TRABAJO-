@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emi-navy: #1c3d73;
+  --color-emi-gold: #ffc300;
+  --color-emi-orange: #ff8c00;
+  --color-emi-cream: #fffdf5;
+  
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-emi-cream text-slate-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card-shadow {
+    box-shadow: 0 20px 50px -12px rgba(28, 61, 115, 0.12);
+  }
+  
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20;
+  }
+
+  .btn-primary {
+    @apply px-8 py-4 bg-emi-navy text-white rounded-2xl font-black uppercase tracking-widest text-xs hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg shadow-emi-navy/20;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-4 bg-white text-emi-navy border-2 border-emi-navy/10 rounded-2xl font-black uppercase tracking-widest text-xs hover:border-emi-navy transition-all;
+  }
+
+  .input-field {
+    @apply w-full p-4 bg-gray-50 rounded-2xl border-none focus:ring-2 focus:ring-emi-navy/10 focus:bg-white transition-all font-bold text-sm;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-emi-navy/10 rounded-full hover:bg-emi-navy/20 transition-colors;
+}
+

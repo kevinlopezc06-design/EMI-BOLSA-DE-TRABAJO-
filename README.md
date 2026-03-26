@@ -18,4 +18,3 @@ View your app in AI Studio: https://ai.studio/apps/f3adc197-22c9-49d8-aa28-200e9
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
-"# bolsa-de-trabjo" 
